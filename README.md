@@ -3,18 +3,16 @@
 > [!WARNING]
 > Work in progress!
 
-**Share:** [`nvkr.link/ananta`](https://nvkr.link/ananta)
-
 **Distributed Fault-Tolerant Robotic System**
 
-Project Ananta is the first research and engineering project under [Navikarana Labs](https://navikarana.io), exploring distributed embedded control, fault detection, diagnosis, and safe recovery.
+Project Ananta is the first research and engineering project under [Arokrit Labs](https://arokrit.org), exploring distributed embedded control, fault detection, diagnosis, and safe recovery.
 
 A tracked robotic rover will serve as the initial test platform.
 
 **See [PROGRESS.md](PROGRESS.md) for the latest development progress.**
 
-- [Project Page](https://navikarana.io/projects/001-ananta/)
-- [Introduction & Development Blog](https://loke.sh/blog/navikarana-project-ananta/introduction/)
+- [Project Page](https://arokrit.org/projects/001-ananta/)
+- [Introduction & Development Blog](https://loke.sh/blog/arokrit-project-ananta/introduction/)
 
 ## Hardware
 
@@ -34,7 +32,7 @@ Activate your Zephyr Python environment and set `ZEPHYR_BASE` to your Zephyr sou
 ### Clone & Build
 
 ```shell
-git clone https://github.com/navikarana-labs/ananta.git
+git clone https://github.com/arokrit-labs/ananta.git
 cd ananta
 
 west build -p always \
